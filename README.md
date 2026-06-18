@@ -1,4 +1,4 @@
-# Superstore E-Commerce Sales Analysis — Exploratory Data Analysis
+# Superstore E-Commerce Sales Analysis: Exploratory Data Analysis
 
 ## Overview
 An exploratory data analysis of a fictional retail Superstore dataset
